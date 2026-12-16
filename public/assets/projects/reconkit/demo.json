@@ -1,0 +1,77 @@
+{
+  "target": "vulnweb.com",
+  "scan_time": "2026-12-14T15:28:15Z",
+  "modules_run": [
+    "dns",
+    "subdomain_passive",
+    "subdomain_bruteforce",
+    "port_scan",
+    "ssl_info",
+    "http",
+    "dir_fuzz",
+    "osint"
+  ],
+  "results": {
+    "dns": {
+      "A": [
+        "44.228.249.3"
+      ],
+      "AAAA": [],
+      "MX": [
+        "10 alt1.aspmx.l.google.com.",
+        "10 alt2.aspmx.l.google.com.",
+        "10 alt3.aspmx.l.google.com.",
+        "10 alt4.aspmx.l.google.com.",
+        "10 aspmx.l.google.com."
+      ],
+      "NS": [
+        "ns-136.awsdns-17.com.",
+        "ns-1450.awsdns-53.org.",
+        "ns-1588.awsdns-06.co.uk.",
+        "ns-557.awsdns-05.net."
+      ],
+      "TXT": [
+        "google-site-verification=4LQORV-lTi-d4GPxtBEQWmFnwff7UAazQc9gZvHukbw",
+        "v=spf1 ~all"
+      ]
+    },
+    "subdomains": [
+      {
+        "host": "vulnweb.com",
+        "ip": "44.228.249.3",
+        "source": "dns_a"
+      },
+      {
+        "host": "www.vulnweb.com",
+        "ip": "44.228.249.3",
+        "source": "bruteforce"
+      }
+    ],
+    "services": [],
+    "ssl": [],
+    "http": [],
+    "directories": [],
+    "osint": {
+      "whois": {
+        "registrar": "Gandi SAS",
+        "creation_date": "2010-06-14 07:50:29+00:00",
+        "expiration_date": "2027-06-14 07:50:29+00:00",
+        "updated_date": "2026-11-16 10:33:23+00:00",
+        "name_servers": [
+          "ns-136.awsdns-17.com",
+          "ns-1450.awsdns-53.org",
+          "ns-1588.awsdns-06.co.uk",
+          "ns-557.awsdns-05.net"
+        ],
+        "whois_emails": [
+          "abuse@support.gandi.net",
+          "e7c92ba29faca2e997bfc9ce58d5c661-57148476@contact.gandi.net"
+        ]
+      },
+      "emails": [
+        "abuse@support.gandi.net",
+        "e7c92ba29faca2e997bfc9ce58d5c661-57148476@contact.gandi.net"
+      ]
+    }
+  }
+}

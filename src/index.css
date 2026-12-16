@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #0B0B0E;
+  --color-reiatsu: #6D28D9;
+  --color-deep: #5B21B6;
+  --color-shinigami: #F5F5F7;
+  --color-kyoka: #38BDF8;
+
+  --font-display: "Anton", Impact, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-void);
+    color: var(--color-shinigami);
+    font-family: var(--font-sans);
+  }
+}
+
+.chromatic-title {
+  font-family: var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 0.92;
+  text-shadow: -3px 0px 0px #6D28D9, 3px 0px 0px #38BDF8;
+}
+
+.bg-halftone {
+  background-image: radial-gradient(rgba(11, 11, 14, 0.28) 1.25px, transparent 1.25px);
+  background-size: 8px 8px;
+}
+
+.bg-halftone-light {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+  background-size: 10px 10px;
+}
+
+.bg-topographic {
+  background-color: #0B0B0E;
+  background-image: url("data:image/svg+xml,%3Csvg width='400' height='400' viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23ffffff' stroke-opacity='0.05' stroke-width='1.2'%3E%3Cpath d='M-50 80 C 80 20, 180 150, 320 90 C 390 60, 430 110, 460 95'/%3E%3Cpath d='M-50 140 C 95 75, 195 210, 340 145 C 405 115, 435 160, 460 150'/%3E%3Cpath d='M-50 210 C 110 145, 210 270, 350 205 C 415 175, 440 220, 460 210'/%3E%3Cpath d='M-50 280 C 125 215, 225 330, 360 270 C 420 240, 445 280, 460 275'/%3E%3Cpath d='M-50 350 C 140 285, 240 390, 370 335 C 425 310, 445 345, 460 340'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.comic-panel {
+  background-color: #F5F5F7;
+  color: #0B0B0E;
+  border: 2px solid #0B0B0E;
+  box-shadow: 6px 6px 0px #5B21B6;
+}
+
+.comic-panel-dark {
+  background-color: #0B0B0E;
+  color: #F5F5F7;
+  border: 2px solid #F5F5F7;
+  box-shadow: 6px 6px 0px #6D28D9;
+}
+
+.comic-btn {
+  border: 2px solid #0B0B0E;
+  box-shadow: 4px 4px 0px #5B21B6;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 150ms ease;
+}
+
+.comic-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #5B21B6;
+}
+
+.comic-btn:active {
+  transform: translate(4px, 4px);
+  box-shadow: 0px 0px 0px #5B21B6;
+}
+
+@keyframes marqueeScroll {
+  0% { transform: translateX(0%); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 22s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

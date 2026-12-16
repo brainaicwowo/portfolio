@@ -1,0 +1,17 @@
+category,item,detail,extra
+dns,A,44.228.249.3,
+dns,MX,10 alt1.aspmx.l.google.com.,
+dns,MX,10 alt2.aspmx.l.google.com.,
+dns,MX,10 alt3.aspmx.l.google.com.,
+dns,MX,10 alt4.aspmx.l.google.com.,
+dns,MX,10 aspmx.l.google.com.,
+dns,NS,ns-136.awsdns-17.com.,
+dns,NS,ns-1450.awsdns-53.org.,
+dns,NS,ns-1588.awsdns-06.co.uk.,
+dns,NS,ns-557.awsdns-05.net.,
+dns,TXT,google-site-verification=4LQORV-lTi-d4GPxtBEQWmFnwff7UAazQc9gZvHukbw,
+dns,TXT,v=spf1 ~all,
+subdomain,vulnweb.com,44.228.249.3,dns_a
+subdomain,www.vulnweb.com,44.228.249.3,bruteforce
+osint_email,abuse@support.gandi.net,,
+osint_email,e7c92ba29faca2e997bfc9ce58d5c661-57148476@contact.gandi.net,,

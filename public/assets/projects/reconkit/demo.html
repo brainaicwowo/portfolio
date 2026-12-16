@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ReconKit Report — vulnweb.com</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0d1117; color: #c9d1d9; margin: 2rem; }
+  h1, h2 { color: #58a6ff; border-bottom: 1px solid #30363d; padding-bottom: 0.4rem; }
+  .meta { background: #161b22; padding: 1rem; border-radius: 6px; border: 1px solid #30363d; margin-bottom: 1.5rem; }
+  table { width: 100%; border-collapse: collapse; margin-bottom: 2rem; background: #161b22; }
+  th, td { text-align: left; padding: 0.6rem 0.8rem; border: 1px solid #30363d; font-size: 0.9rem; }
+  th { background: #21262d; color: #f0f6fc; }
+</style>
+</head>
+<body>
+  <h1>ReconKit Reconnaissance Report — vulnweb.com</h1>
+  <div class="meta">
+    <strong>Target:</strong> vulnweb.com &nbsp;|&nbsp;
+    <strong>Scan Time (UTC):</strong> 2026-12-14T15:28:15Z &nbsp;|&nbsp;
+    <strong>Modules Run:</strong> dns, subdomain_passive, subdomain_bruteforce, port_scan, ssl_info, http, dir_fuzz, osint
+  </div>
+
+  <h2>DNS Records</h2>
+  <table><tr><th>Type</th><th>Value</th></tr><tr><td>A</td><td>44.228.249.3</td></tr><tr><td>MX</td><td>10 alt1.aspmx.l.google.com.</td></tr><tr><td>MX</td><td>10 alt2.aspmx.l.google.com.</td></tr><tr><td>MX</td><td>10 alt3.aspmx.l.google.com.</td></tr><tr><td>MX</td><td>10 alt4.aspmx.l.google.com.</td></tr><tr><td>MX</td><td>10 aspmx.l.google.com.</td></tr><tr><td>NS</td><td>ns-136.awsdns-17.com.</td></tr><tr><td>NS</td><td>ns-1450.awsdns-53.org.</td></tr><tr><td>NS</td><td>ns-1588.awsdns-06.co.uk.</td></tr><tr><td>NS</td><td>ns-557.awsdns-05.net.</td></tr><tr><td>TXT</td><td>google-site-verification=4LQORV-lTi-d4GPxtBEQWmFnwff7UAazQc9gZvHukbw</td></tr><tr><td>TXT</td><td>v=spf1 ~all</td></tr></table>
+
+  <h2>Subdomains</h2>
+  <table><tr><th>Host</th><th>IP</th><th>Source</th></tr><tr><td>vulnweb.com</td><td>44.228.249.3</td><td>dns_a</td></tr><tr><td>www.vulnweb.com</td><td>44.228.249.3</td><td>bruteforce</td></tr></table>
+
+  <h2>Open Ports &amp; Services</h2>
+  <table><tr><th>Host</th><th>Port</th><th>Service</th><th>Banner</th></tr><tr><td colspan='4'>No open ports found</td></tr></table>
+
+  <h2>SSL / TLS Certificates</h2>
+  <table><tr><th>Host</th><th>TLS</th><th>Issuer</th><th>Expiry</th><th>SANs</th></tr><tr><td colspan='5'>No TLS certificates inspected</td></tr></table>
+
+  <h2>HTTP / HTTPS Endpoints</h2>
+  <table><tr><th>URL</th><th>Status</th><th>Title</th><th>Technologies</th></tr><tr><td colspan='4'>No HTTP endpoints responded</td></tr></table>
+
+  <h2>Discovered Directories &amp; Paths</h2>
+  <table><tr><th>URL</th><th>Status</th><th>Bytes</th><th>Redirect</th></tr><tr><td colspan='4'>No hidden paths discovered</td></tr></table>
+
+  <h2>OSINT Emails</h2>
+  <table><tr><th>Email Address</th></tr><tr><td>abuse@support.gandi.net</td></tr><tr><td>e7c92ba29faca2e997bfc9ce58d5c661-57148476@contact.gandi.net</td></tr></table>
+</body>
+</html>
