@@ -3,7 +3,7 @@ import { intro } from '../../data/portfolio';
 import { useAudio } from '../../context/AudioContext';
 
 /* ---------- config ---------- */
-const AIZEN_SRC = '/assets/img/aizen.png';
+const AIZEN_SRC = '/assets/img/sword.png';
 const FALLBACK_SRC = '/assets/img/sword.png';
 
 const DURATION_MS = 4800; // total loading time
